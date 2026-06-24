@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Margarine&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="draw" src="music/digitalstore07-laughing-430442.mp3"></audio>  
+    <audio id="lose" src="music/freesound_community-sadwhisle-91469.mp3"></audio>  
+    <audio id="win" src="music/mrstokes302-success-videogame-sfx-mrstokes302-423626.mp3"></audio>  
+
+    <div class="nav-part">
+        <h1>Rock Paper Scissors</h1>
+    </div>
+    <div class="choices">
+        <div class="choice" id="rock">
+            <img src="images/rock.png">
+        </div>
+        <div class="choice" id="paper">
+            <img src="images/paper.png">
+        </div>
+        <div class="choice" id="scissors">
+            <img src="images/scissors.png">
+        </div>
+    </div>
+    <div class="selection display">
+        <p id="user"></p>
+        <p id="comp"></p>
+    </div>
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p>User</p>
+        </div>
+        <div class="score">
+            <p id="comp-score">0</p>
+            <p>Computer</p>
+        </div>
+        <div class="score">
+            <p id="draw-score">0</p>
+            <p>Draw</p>
+        </div>
+    </div>
+    <div class="msg-container">
+        <div id="msg">Play your move</div>
+    </div>
+    <button id="reset">Reset</button>
+    <script src="app.js"></script>
+</body>
+</html>
